@@ -1,0 +1,29 @@
+# Query: Qry SubRpt Lead Unqualified by Delivery Location
+
+**Type:** Select  
+**Has Parameters:** No  
+**Has Joins:** No  
+**Has Subquery:** No
+
+## Tables Referenced
+
+- SubQry
+- SubQry Count Process Status by Delivery Location Criteria
+
+## Columns Selected
+
+- Count([SubQry Count Process Status by Delivery Location Criteria].[Entrepreneur 
+- Status
+- [SubQry Count Process Status by Delivery Location Criteria].[Sort Order]
+
+## Where Clause
+
+```
+((([SubQry Count Process Status by Delivery Location Criteria].[Process Status I
+```
+
+## SQL
+
+```sql
+SELECT Count([SubQry Count Process Status by Delivery Location Criteria].[Entrepreneur , [SubQry Count Process Status by Delivery Location Criteria].Status, [SubQry Count Process Status by Delivery Location Criteria].[Sort Order] FROM [SubQry Count Process Status by Delivery Location Criteria] WHERE ((([SubQry Count Process Status by Delivery Location Criteria].[Process Status I
+```

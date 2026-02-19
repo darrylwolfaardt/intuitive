@@ -1,0 +1,159 @@
+# Module: Form_Entrepreneur Pipeline List
+
+**Type:** Form  
+**Lines of Code:** 382  
+**Source:** `ms_access_files\purple\Forms\Frm Entrepreneur Pipeline List.txt`
+
+## Dependencies
+
+**Module Dependencies:**
+- Actdatabase
+
+**Tables Accessed:**
+- DatabaseUsers
+- Principal
+- Delivery
+- Divisions
+- Qry
+- IndustryLookup
+- Lead
+
+**Forms Referenced:**
+- Frm
+
+## Procedures
+
+### UpdateList
+
+**Type:** Public Sub  
+**Lines:** 116  
+
+**Calls:** OpenRecordset, Chr, UpdateList, WHERE, Column
+
+**Complexity Notes:**
+- ⚠️ High branching (29 If statements)
+- ⚠️ Large procedure (116 lines)
+
+### ClearFilters_Click
+
+**Type:** Private Sub  
+**Lines:** 24  
+
+**Calls:** Selected, ClearFilters_Click
+
+### CriteriaCombo1_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 3  
+
+**Calls:** CriteriaCombo1_AfterUpdate
+
+### CriteriaCombo2_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 3  
+
+**Calls:** CriteriaCombo2_AfterUpdate
+
+### Dashboards_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 59  
+
+**Calls:** IsLoaded, Dashboards_AfterUpdate
+
+**Complexity Notes:**
+- ⚠️ High branching (18 If statements)
+
+### EntrepreneurList_DblClick
+
+**Type:** Private Sub  
+**Lines:** 7  
+**Parameters:** `Cancel As Integer`  
+
+**Calls:** EntrepreneurList_DblClick
+
+### EntrepreneurList_KeyDown
+
+**Type:** Private Sub  
+**Lines:** 19  
+**Parameters:** `KeyCode As Integer, Shift As Integer`  
+
+**Calls:** EntrepreneurList_KeyDown, DeleteEntrepreneur
+
+**Complexity Notes:**
+- ⚠️ High branching (6 If statements)
+
+### EntrepreneurStatus_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 3  
+
+**Calls:** EntrepreneurStatus_AfterUpdate
+
+### Filter1_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 41  
+
+**Calls:** Filter1_AfterUpdate, WHERE
+
+**Complexity Notes:**
+- ⚠️ High branching (9 If statements)
+
+### Filter2_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 41  
+
+**Calls:** WHERE, Filter2_AfterUpdate
+
+**Complexity Notes:**
+- ⚠️ High branching (9 If statements)
+
+### Form_Activate
+
+**Type:** Private Sub  
+**Lines:** 3  
+
+**Calls:** Form_Activate
+
+### Form_Open
+
+**Type:** Private Sub  
+**Lines:** 17  
+**Parameters:** `Cancel As Integer`  
+
+**Calls:** Form_Open
+
+### CloseFOrm_Click
+
+**Type:** Private Sub  
+**Lines:** 13  
+
+**Calls:** CloseFOrm_Click
+
+**Complexity Notes:**
+- ⚠️ Contains GoTo statements
+
+### ReportMenu_Click
+
+**Type:** Private Sub  
+**Lines:** 4  
+
+**Calls:** ReportMenu_Click
+
+### StrCriteria1_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 3  
+
+**Calls:** StrCriteria1_AfterUpdate
+
+### StrCriteria2_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 3  
+
+**Calls:** StrCriteria2_AfterUpdate
+

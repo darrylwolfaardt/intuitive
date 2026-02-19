@@ -1,0 +1,59 @@
+# Module: Form_Edit Badges
+
+**Type:** Form  
+**Lines of Code:** 110  
+**Source:** `ms_access_files\ruby\Forms\Frm Edit Badges.txt`
+
+## Dependencies
+
+**Module Dependencies:**
+- RecSet
+- Actdatabase
+
+**Tables Accessed:**
+- End
+- RecSet
+
+**Forms Referenced:**
+- Frm
+
+## Procedures
+
+### CloseForm_Click
+
+**Type:** Private Sub  
+**Lines:** 13  
+
+**Calls:** CloseForm_Click
+
+**Complexity Notes:**
+- ⚠️ Contains GoTo statements
+
+### Form_Close
+
+**Type:** Private Sub  
+**Lines:** 5  
+
+**Calls:** Form_Close, IsLoaded
+
+### SaveAndAdd_Click
+
+**Type:** Private Sub  
+**Lines:** 24  
+
+**Calls:** Fields, SaveAndAdd_Click, OpenRecordset
+
+### SaveAndExit_Click
+
+**Type:** Private Sub  
+**Lines:** 25  
+
+**Calls:** Fields, SaveAndExit_Click, OpenRecordset
+
+### TrainingType_AfterUpdate
+
+**Type:** Private Sub  
+**Lines:** 33  
+
+**Calls:** TrainingType_AfterUpdate
+

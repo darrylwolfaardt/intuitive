@@ -1,0 +1,24 @@
+# Form: Lump Sum Allocation Dialog
+
+**Caption:** Lump Sum Allocation Dialog  
+**Record Source:** Unbound  
+**Has Code Behind:** Yes  
+**Source:** `ms_access_files\garnet\Forms\Frm Lump Sum Allocation Dialog.txt`
+
+## Controls (7)
+
+| Control Name | Type | Control Source |
+|-------------|------|----------------|
+| MS Sans Serif | CommandButton | - |
+| Calibri | ListBox | - |
+| OKButton | CommandButton | - |
+| CancelButton | CommandButton | - |
+| Principal Project | ComboBox | - |
+| Label27 | Label | - |
+| Label57 | Label | - |
+
+## Event Procedures
+
+- Form_Close
+- OKButton_Click
+- CancelButton_Click

@@ -1,0 +1,29 @@
+# Query: Payment Term LookUp
+
+**Type:** Select  
+**Has Parameters:** Yes  
+**Has Joins:** No  
+**Has Subquery:** No
+
+## Tables Referenced
+
+- dbo_Lookups
+
+## Columns Selected
+
+- ValLnk1
+- ShortNme
+- Grp
+- Id
+
+## Where Clause
+
+```
+(((dbo_Lookups.Grp)=11))
+```
+
+## SQL
+
+```sql
+SELECT dbo_Lookups.ValLnk1, dbo_Lookups.ShortNme, dbo_Lookups.Grp, dbo_Lookups.Id FROM [dbo_Lookups] WHERE (((dbo_Lookups.Grp)=11))
+```
